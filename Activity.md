@@ -11,6 +11,8 @@ Meeting objective is to complete design specification and prepare project presen
 Meeting with eStudio in order to go over project presentation and refine delivery.
 ###### Meeting with customers 3/9/2015
 Discuss project progress and how we are to proceed.
+###### Group meeting 3/13/2015
+Met with team to address changes in requirements from 3/9 meeting. 
 ### Stephen Parsons
 ###### Met with Seales 2/3/2015
 Organized meeting schedule and agenda.
@@ -24,6 +26,8 @@ Meeting objective is to complete design specification and prepare project presen
 Meeting with eStudio in order to go over project presentation and refine delivery.
 ###### Meeting with customers 3/9/2015
 Discuss project progress and how we are to proceed.
+###### Group meeting 3/13/2015
+Met with team to address changes in requirements from 3/9 meeting. 
 ### John Walker
 ###### Met with Seales 2/3/2015
 Noted primary and secondary features desired by the customer.
@@ -43,3 +47,5 @@ Meeting objective is to complete design specification and prepare project presen
 Meeting with eStudio in order to go over project presentation and refine delivery.
 ###### Meeting with customers 3/9/2015
 Discuss project progress and how we are to proceed.
+###### Group meeting 3/13/2015
+Met with team to address changes in requirements from 3/9 meeting. 
