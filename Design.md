@@ -1,5 +1,5 @@
 #Overview
-some shit
+some stuff
 
 #Platform
 chrome and firefox
