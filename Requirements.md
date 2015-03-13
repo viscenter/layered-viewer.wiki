@@ -8,4 +8,9 @@ The image viewer is written in Javascript. It is tested on Chromium and Firefox.
 ## Secondary (stretch goals in decreasing order of priority)
 
 + Support for painting transparency onto layers: Rather than only 0 or 100% opacity, the viewer should allow transparent layers so the differences between layers can be seen more clearly.
-+ Project versioning. It should be possible for users of the image viewer to save their current images and the state of the viewer as JSON, and be able to share them. We should be able to do this by storing project maps as JSON as Github gists. 
+
+# Server
+## Core
++ Host dzi collections.
+## Secondary
++ The customer is using TIFF images. It would be nice if users could submit images to the server for dzc conversion and hosting.
