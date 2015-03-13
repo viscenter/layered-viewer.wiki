@@ -17,7 +17,7 @@
 
 ###### March 13 - Design Completed 
 
-###### March 16 - Meeting to Evaluate Technical Progress, Discuss Test Plan
+###### March 23 - Meeting to Evaluate Technical Progress, Discuss Test Plan
 
 ###### April 6 - Test Plan Due on Project Web Page
 
