@@ -1,3 +1,14 @@
+#Overview
+some shit
+
+#Platform
+chrome and firefox
+
+#Architecture
+![](http://imgh.us/design.svg)
+
+#User Screens
+
 Openseadragon solves tiled image viewing but there are some issues when it comes to adding dynamic functionality like painting and layer switching. We're going to work with the dzi format for layers.
 
 # Primary requirements
