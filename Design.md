@@ -58,11 +58,11 @@ In order to organize the image sets we will use the JavaScript Object Notation (
         ["i","http://i.imgur.com/kDIsPlR.jpg"],
         ["j","http://i.imgur.com/i4zGiQX.jpg"],
         ["k","http://i.imgur.com/fjfLnPc.jpg"],
-        ["l","http://i.imgur.com/kwJEBkL.jpg"],
-        ["m","/home/blackstache/Pictures/pic.png"]
+        ["l","http://i.imgur.com/kwJEBkL.jpg"]
     ]]
 ] 
 ```
+Here we can see that the set has a name for each "page" as well as a name for each "layer" within the page. The names of the pages/layers will be displayed to the viewer at all times so they know what they are looking at.
 
 #User Screens
 ![](http://i.imgur.com/zVeeRDR.png)
