@@ -13,7 +13,7 @@
 
 ###### March 9 - Midterm Presentation to Class
 
-###### March 9 - Meeting with Customer at 4 pm to Discuss Completed Design Specification
+###### March 9 - Meeting with Customer at 4 pm to Discuss Design Specification
 
 ###### March 13 - Design Completed 
 
