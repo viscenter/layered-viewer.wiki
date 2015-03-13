@@ -16,6 +16,54 @@ For our purposes we will use OpenSeaDragon which is a client-side JavaScript lib
 
 As the django (Python) backend receives requests for image tiles, it will use the Deep Zoom Image (DZI) format in order to organize and send back the tiles. DZI has an XML file for each tiled image pyramid which defines the available tiles and their organization. Since the client-side program will be using OpenSeaDragon which requests specific tiles, the backend need only serve the requested tiles as specified in the XML file for that image.
 
+In addition to each image being organized on the backend as a tiled image pyramid, the images are organized into sets. Each set is comprised of multiple "pages", each of which has various "layers". One of these layers is a tiled image pyramid of its own. For example in an image set for the Chad Gospels manuscript, there would be a "page" for each page of the manuscript. The user can use the x/z buttons on the keyboard in order to navigate through these pages and find the page they want to view. Once there, there will be multiple layers available for both the foreground and background. The user can use the arrow keys or w/a/s/d in order to switch the foreground or background image. Each time the user changes the image being viewed, new tiles are requested from the backend.
+
+In order to organize the image sets we will use the JavaScript Object Notation (JSON) format. One example of an image set stored in this format is as follows:
+
+```
+[
+    ["130",[
+        ["1929","http://i.imgur.com/kZIxe1M.jpg"],
+        ["1962","http://i.imgur.com/hGn3zZY.jpg"],
+        ["2003","http://i.imgur.com/sMnwUl5.jpg"],
+        ["2010","http://i.imgur.com/OpH6k13.jpg"]
+    ]],
+    ["143",[
+        ["1962","http://i.imgur.com/IzscS6I.jpg"],
+        ["2003","http://i.imgur.com/ss6dPpx.jpg"],
+        ["2010","http://i.imgur.com/2EAi185.jpg"]
+    ]],
+    ["eye",[
+        ["manual","http://i.imgur.com/yYEh4pH.jpg"],
+        ["training","http://i.imgur.com/I7kydTB.jpg"]
+    ]],
+    ["spine",[
+        ["before","http://i.imgur.com/HmuYoTQ.jpg"],
+        ["after","http://i.imgur.com/EXmkZIo.jpg"]
+    ]],
+    ["brain",[
+        ["A","http://i.imgur.com/ZXtiAvu.jpg"],
+        ["C","http://i.imgur.com/i4e2o28.jpg"],
+        ["B","http://i.imgur.com/FMaaBJ8.jpg"]
+    ]],
+    ["helen",[
+        ["a","http://i.imgur.com/VoEbsZU.jpg"],
+        ["b","http://i.imgur.com/WXTwlqD.jpg"],
+        ["c","http://i.imgur.com/tDecIgE.jpg"],
+        ["d","http://i.imgur.com/IRcqoyw.jpg"],
+        ["e","http://i.imgur.com/Wzx7zBP.jpg"],
+        ["f","http://i.imgur.com/1qXcTUQ.jpg"],
+        ["g","http://i.imgur.com/xIKH6Fu.jpg"],
+        ["h","http://i.imgur.com/61lbDD3.jpg"],
+        ["i","http://i.imgur.com/kDIsPlR.jpg"],
+        ["j","http://i.imgur.com/i4zGiQX.jpg"],
+        ["k","http://i.imgur.com/fjfLnPc.jpg"],
+        ["l","http://i.imgur.com/kwJEBkL.jpg"],
+        ["m","/home/blackstache/Pictures/pic.png"]
+    ]]
+] 
+```
+
 #User Screens
 ![](http://i.imgur.com/zVeeRDR.png)
 
@@ -23,21 +71,4 @@ As the django (Python) backend receives requests for image tiles, it will use th
 ##Using existing image set
 ##Creating image sets
 
-Openseadragon solves tiled image viewing but there are some issues when it comes to adding dynamic functionality like painting and layer switching. We're going to work with the dzi format for layers.
 
-# Primary requirements
-These are the most important requirements.
-
-
-
-# Proposals
-
-These are ideas that haven't been agreed on.
-
-## Implementing painting
-
-Pretend you are the client. You're displaying a tiled set of images at a certain resolution, and you've painted a bit. Now you zoom deeper into the next set of images. Are the effects still present in this layer? And if you zoom back out to your initial viewpoint, you expect the effects you've painted to be preserved. If you have enough memory to do that, then tiling only saves bandwidth.
-
-### Proposal 1
-
-Each client is drawing on an image. At any time, we know what the viewport for the client is. So the client needs to send deltas (what has changed in each step) to the backend. The backend records deltas, and periodically aggregates them and translates them into dzi's. This gets us an efficient undo/redo tree, solves the memory limit problem on the client and also helps for implementing saving.
