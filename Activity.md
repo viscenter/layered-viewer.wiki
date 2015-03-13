@@ -1,0 +1,45 @@
+### Thomas Loy
+###### Met with Seales 2/3/2015
+Took notes on design with respect to the customer's vision for the project.
+###### Team meeting 2/13/2015
+Presented rough sketch of design, worked with other team members to align design with customer goals and technical constraints.
+###### EDay 2/28/2015
+Stood at project table and discussed our project with kids and students. Discussed the computer science program and life at UK with some prospective students.
+###### Team meeting 3/3/2015
+Meeting objective is to complete design specification and prepare project presentation.
+###### EStudio meeting 3/5/2015
+Meeting with eStudio in order to go over project presentation and refine delivery.
+###### Meeting with customers 3/9/2015
+Discuss project progress and how we are to proceed.
+### Stephen Parsons
+###### Met with Seales 2/3/2015
+Organized meeting schedule and agenda.
+###### Team meeting 2/13/2015
+Used customer goals to give input on design and technical architecture discussion.
+###### EDay 2/28/2015
+Stood at project table and discussed our project with kids and students. Discussed the computer science program and life at UK with some prospective students.
+###### Team meeting 3/3/2015
+Meeting objective is to complete design specification and prepare project presentation.
+###### EStudio meeting 3/5/2015
+Meeting with eStudio in order to go over project presentation and refine delivery.
+###### Meeting with customers 3/9/2015
+Discuss project progress and how we are to proceed.
+### John Walker
+###### Met with Seales 2/3/2015
+Noted primary and secondary features desired by the customer.
+###### Team meeting 2/13/2015
+Took design and customer goals into account and created rough preliminary architecture for the application.
+###### Saving feature 2/19/2015
+Worked on saving projects via github gists.
+###### Cleanup 2/28/2015
+Produced a branch with some code cleanup and restructuring (awaiting merge)
+###### EDay 2/28/2015
+Stood at project table and discussed our project with kids and students. Discussed the computer science program and life at UK with some prospective students.
+###### Saving feature 3/1/2015
+More progress. Should have a prototype ready on Friday. 
+###### Team meeting 3/3/2015
+Meeting objective is to complete design specification and prepare project presentation.
+###### EStudio meeting 3/5/2015
+Meeting with eStudio in order to go over project presentation and refine delivery.
+###### Meeting with customers 3/9/2015
+Discuss project progress and how we are to proceed.
