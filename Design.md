@@ -1,9 +1,5 @@
 #Overview
-Inspired by a need to better understand how ancient manuscripts physically degrade over time, we are developing this tool to visualize layered sets of image data. Multiple layers, or photographs of the same object, can be viewed simultaneously.
-
-Previously when observing changes in between image layers, it was necessary to flip entirely between images. With only two layers, some side-by-side comparison is useful through a slider interface such as this one: http://www.abc.net.au/news/specials/typhoon-haiyan-photos-before-after/ However, this useful form of direct comparison was not possible with three or more layers.
-
-This novel interface allows a user to visualize changes in between any number of layers easily and without the need of complex software tools such as Adobe Photoshop. The "flashlight" concept allows for intuitive viewing of layered sets of images.
+The client viewer will used tiled imaging in order to support large, high resolution images. In order to achieve this there will be a backend which hosts tiled image pyramids. As the user pans and zooms, the client application will request tiled images to be served to the viewer. These will be prepared on HTML5 Canvas elements and then rendered on screen.
 
 #Platform
 The application will be developed to be compatible with the following desktop browsers:
@@ -21,10 +17,11 @@ For our purposes we will use OpenSeaDragon which is a client-side JavaScript lib
 As the django (Python) backend receives requests for image tiles, it will use the Deep Zoom Image (DZI) format in order to organize and send back the tiles. DZI has an XML file for each tiled image pyramid which defines the available tiles and their organization. Since the client-side program will be using OpenSeaDragon which requests specific tiles, the backend need only serve the requested tiles as specified in the XML file for that image.
 
 #User Screens
+![](http://i.imgur.com/zVeeRDR.png)
 
 #User Scenarios
 ##Using existing image set
-##
+##Creating image sets
 
 Openseadragon solves tiled image viewing but there are some issues when it comes to adding dynamic functionality like painting and layer switching. We're going to work with the dzi format for layers.
 
