@@ -67,10 +67,13 @@ Here we can see that the set has a name for each "page" as well as a name for ea
 The user can organize their own JSON files in order to specify how they want images organized and where the tiled image pyramids are stored. In the above JSON example the URLs point to complete images, but in the future they will point to the backend server and will point to a tiled image pyramid rather than one image file. We will write tools (short scripts) specifically for this customer which will organize their image directory into a JSON for the viewer and which will also tile the images and host them on our server. This way the customer can start with the images organized in a directory structure as they are now, and will end with the image viewer having access to an organized corpus of tiled images. 
 
 #User Screens
+The user will, upon visiting the web page, see the below screen, although the image will be either the foreground image in their saved image set, or a default image chosen by the developers. On the screen will be the foreground image, the flashlight tool, and options in the top right to view help regarding the controls, an option to add images to the set, an option to cycle through registered image sets, and options to pan and zoom.
 ![](http://i.imgur.com/zVeeRDR.png)
 
 #User Scenarios
+The user has two primary use scenarios, elaborated upon below:
 ##Using existing image set
+If the user wishes to use an existing image set, they may select from the extant ones by using the menu "images" in top left.
 ##Creating image sets
-
+If the user wishes to create a new image set, they may select the "new image set" option (which is currently not available). This option will create a javascript windowed form in which the user can add links to images they wish to be in the set. When the user is finished, they will click a button labeled "create set", and be prompted to give the name of the set. When each link is added, the JSON file will be updated appropriately.
 
