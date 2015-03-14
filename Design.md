@@ -1,5 +1,5 @@
 #Overview
-The client viewer will used tiled imaging in order to support large, high resolution images. In order to achieve this there will be a backend which hosts tiled image pyramids. As the user pans and zooms, the client application will request tiled images to be served to the viewer. These will be prepared on HTML5 Canvas elements and then rendered on screen.
+The client viewer will use tiled imaging in order to support large, high resolution images. In order to achieve this there will be a backend that hosts tiled image pyramids. As the user pans and zooms, the client application will request tiled images to be served to the viewer. These will be prepared on HTML5 Canvas elements and then rendered on screen.
 
 #Platform
 The application will be developed to be compatible with the following desktop browsers:
@@ -8,7 +8,7 @@ The application will be developed to be compatible with the following desktop br
 
 #Architecture
 ![](http://imgh.us/design.svg)
-At all times, there will be a foreground image and a background image (shown inside the flashlight). Each of these will be rendered on an HTML5 Canvas element inside the client viewer. In order to create the flashlight effect, circular clipping will be applied to the area around the cursor on the image in the foreground canvas. The foreground will be rendered over the background with the effect of a hole cut through the foreground allowing the user to see the background image through the flashlight. 
+At all times, there will be a foreground image and a background image (shown inside the flashlight). Each of these will be rendered on an HTML5 Canvas element inside the client viewer. In order to create the flashlight effect, circular clipping will be applied to the area around the cursor on the image in the foreground canvas. The foreground will be rendered over the background with the effect of a hole cut through the foreground, allowing the user to see the background image through the flashlight. 
 
 The customer has recently expressed interest in rendering large images at high resolution, which has changed the project requirements and architecture. Instead of rendering the entire image inside of the canvas element, we will use image tiling. Image tiling breaks down a large image into multiple sections at multiple resolutions. For example an image tile directory may have the complete image at a low resolution, followed by quadrants of the image in a medium resolution, and sub-quadrants at a higher resolution. The idea is that as the user pans and zooms, the client application can request only the high resolution portions of the image that are needed for rendering. This effect can be observed in online mapping applications which load portions of the maps in chunks as the user quickly pans and zooms. The benefit of this approach is that the user can zoom in to incredible detail without having to load massive image files into the browser. The primary use of this application is observing fine details, so it is important that this be possible in order to progress the application from a neat viewer to one that is really practical for observing change.
 
