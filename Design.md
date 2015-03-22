@@ -77,3 +77,5 @@ If the user wishes to use an existing image set, they may select from the extant
 ##Creating image sets
 If the user wishes to create a new image set, they may select the "new image set" option (which is currently not available). This option will create a javascript windowed form in which the user can add links to images they wish to be in the set. When the user is finished, they will click a button labeled "create set", and be prompted to give the name of the set. When each link is added, the JSON file will be updated appropriately.
 
+#Sizing Estimate
+The final user interface will be a single webpage. We estimate the page will require around 200-300 lines of HTML and CSS formatting. The bulk of the code will be in the JavaScript client application which will render the images and will send requests to the backend hosting the image pyramids. We estimate this interface will be 500-1000 lines of JavaScript. The backend is responsible only for serving the images and we believe this can be accomplished with 100-200 lines of Python.
