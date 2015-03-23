@@ -49,3 +49,5 @@ Meeting with eStudio in order to go over project presentation and refine deliver
 Discuss project progress and how we are to proceed.
 ###### Group meeting 3/13/2015
 Met with team to address changes in requirements from 3/9 meeting. 
+###### Converting images to dzi 3/23/2015
+Converted downsampled image collection to dzi
