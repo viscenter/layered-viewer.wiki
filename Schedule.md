@@ -17,11 +17,19 @@
 
 ###### March 13 - Design Completed 
 
-###### March 23 - Meeting to Evaluate Technical Progress, Discuss Test Plan
+###### March 25 - Meeting to Evaluate Technical Progress, Discuss Development Schedule
+
+###### March 27 - django serving collections and viewer w/o layer support. (downsampled) image collection converted to dzi. 
+
+###### April 3 - Layers prototype available, test plan formulated.
 
 ###### April 6 - Test Plan Due on Project Web Page
 
-###### April 13-17 - Project Status Meeting with Professor
+###### April 10 - Polished interface design complete. Address shortcomings in between prototype and design.
+
+###### April 13 - Project Status Meeting with Professor
+
+###### April 17 - Further work documentation complete.
 
 ###### April 20-24 - Practice Marksbury Presentation
 
