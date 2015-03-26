@@ -13,6 +13,8 @@ Meeting with eStudio in order to go over project presentation and refine deliver
 Discuss project progress and how we are to proceed.
 ###### Group meeting 3/13/2015
 Met with team to address changes in requirements from 3/9 meeting. 
+
+
 ### Stephen Parsons
 ###### Met with Seales 2/3/2015
 Organized meeting schedule and agenda.
@@ -27,7 +29,13 @@ Meeting with eStudio in order to go over project presentation and refine deliver
 ###### Meeting with customers 3/9/2015
 Discuss project progress and how we are to proceed.
 ###### Group meeting 3/13/2015
-Met with team to address changes in requirements from 3/9 meeting. 
+Met with team to address changes in requirements from 3/9 meeting.
+###### Team meeting 3/25/2015
+Discussed updated design with customer and implementation details. All team members now have access to infoforest.vis.uky.edu server.
+###### Client prototype 3/25/2015
+Implemented client prototype using customer server to serve image pyramids and OpenSeaDragon to render/pan/zoom tiled manuscript images.
+
+
 ### John Walker
 ###### Met with Seales 2/3/2015
 Noted primary and secondary features desired by the customer.
