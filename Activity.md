@@ -13,7 +13,8 @@ Meeting with eStudio in order to go over project presentation and refine deliver
 Discuss project progress and how we are to proceed.
 ###### Group meeting 3/13/2015
 Met with team to address changes in requirements from 3/9 meeting. 
-
+###### Test plan 4/5/2015
+Primary author of test plan
 
 ### Stephen Parsons
 ###### Met with Seales 2/3/2015
@@ -34,7 +35,8 @@ Met with team to address changes in requirements from 3/9 meeting.
 Discussed updated design with customer and implementation details. All team members now have access to infoforest.vis.uky.edu server.
 ###### Client prototype 3/25/2015
 Implemented client prototype using customer server to serve image pyramids and OpenSeaDragon to render/pan/zoom tiled manuscript images.
-
+###### Stacked canvases 4/5/2015
+Added styling necessary to stack two OSD clients on top of one another.
 
 ### John Walker
 ###### Met with Seales 2/3/2015
@@ -59,3 +61,5 @@ Discuss project progress and how we are to proceed.
 Met with team to address changes in requirements from 3/9 meeting. 
 ###### Converted images to dzi 3/23/2015
 Converted downsampled image collection to dzi. Shared with team under /home/johnw/images
+###### Synchronized OSD clients 4/5/2015
+Added code necessary to keep two separate OSD clients on the same zoom and pan level.
