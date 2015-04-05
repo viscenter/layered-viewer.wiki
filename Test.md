@@ -13,6 +13,14 @@ Unit testing will consist of supplying inputs to the backend (Django web server)
 3. Test that the frontend fails gracefully by returning an error message if given an incorrectly formatted JSON file, or the address given doesn't point to a JSON file.
 
 ## Integration/Function Testing
+Integration/Function Testing will consist of testing each user input and ensuring the system responds correctly.
+The list of tests follows.
+
+1. When the user enters an address to a JSON file, system should attempt to load image set from that file.
+2. When the user clicks the "+" button on the interface, or moves the mouse scroll wheel forwards, the layers should zoom in simultaneously. 
+3. When the user clicks the "-" button on the interface, or moves the mouse scroll wheel backwards, the layers should zoom out simultaneously.
+4. When the user clicks the button to switch foreground and background layers, the layers should retain their current position and zoom level, but switch places.
+5. When the user 
 
 ## System Testing
 
