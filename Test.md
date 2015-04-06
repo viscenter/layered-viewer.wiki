@@ -1,5 +1,5 @@
 ## Unit Testing
-Unit testing will consist of supplying inputs to the backend (Django web server) and frontend (OpenSeaDragon, HTML5 canvas, JavaScript) respectively, and ensuring the correctness of the output. A list of specific tests follows. Testing methods will include error checking, boundary conditions, and code inspection.
+Unit testing will consist of supplying inputs to the backend (Django web server version 1.7) and frontend (OpenSeaDragon version 1.2.1, HTML5 canvas, JavaScript ECMAScript 5) respectively, and ensuring the correctness of the output. A list of specific tests follows. Testing methods will include error checking, boundary conditions, and code inspection.
 
 ####Backend
 1. Test that the backend launches on the deployment server.
