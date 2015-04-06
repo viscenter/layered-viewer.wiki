@@ -32,8 +32,8 @@ The list of tests follows.
 ## System Testing
 The system testing consists of ensuring that the backend remains functional and the system works on the browsers and browser versions noted in the requirements. The list of tests follows.
 
-1. The server (infoforest.vis.uky.edu) should run continuously.
-2. The system should work on Google Chrome Version 39 and Mozilla Firefox Version 36.
+1. The server (infoforest.vis.uky.edu) should run continuously. Aforementioned backend unit tests will be run on this server.
+2. The system should work on Google Chrome Version 39 and Mozilla Firefox Version 36. Aforementioned frontend unit tests, as well as function tests, will be run on these browsers and versions.
 
 ## Customer/User Testing
 Customer Testing can be performed by members of the Vis center who will be using the layered image viewer. Specifically, Dr. Brent Seales and Seth Parker can provide feedback on system functionality and UI design.
