@@ -9,8 +9,7 @@ Unit testing will consist of supplying inputs to the backend (Django web server)
 1. Test that the canvas(es) renders the image(s) served.
 2. Test that the frontend correctly interprets a given JSON file.
 3. Test that the frontend fails gracefully (returns an error message without crashing, then returns to the default state of serving the default image set) if given an incorrectly formatted JSON file, or the address given doesn't point to a JSON file.
-4. Test that OpenSeaDragon fails gracefully if given an improperly formatted XML file or one that points to a nonexistent image (tile).
-5. Test that OpenSeaDragon parses given XML files correctly.
+4. Test that the client fails gracefully if given an improperly formatted dzi file or one that points to a nonexistent image tileset.
 
 ## Integration/Function Testing
 Integration/Function Testing will consist of testing each user input and ensuring the system responds as stated in the requirements.
