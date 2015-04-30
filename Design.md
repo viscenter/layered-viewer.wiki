@@ -29,7 +29,7 @@ In order to organize the image sets we will use the JavaScript Object Notation (
        "pixelsPerMeter": 13000},
       {"dzi": "/data/dzi/2010/ChadGospels-001-FrontCover-2010.dzi",
        "version": "2010",
-       "pixelsPerMeter": 13000}}]}
+       "pixelsPerMeter": 13000}]}}
 ```
 Here we can see that the set has a name for each "page" as well as a name for each "layer" within the page. The names of the pages/layers will be displayed to the viewer at all times so they know what they are looking at.
 
