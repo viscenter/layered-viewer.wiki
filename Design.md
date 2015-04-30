@@ -21,46 +21,15 @@ In addition to each image being organized on the backend as a tiled image pyrami
 In order to organize the image sets we will use the JavaScript Object Notation (JSON) format. One example of an image set stored in this format is as follows:
 
 ```
-[
-    ["130",[
-        ["1929","http://i.imgur.com/kZIxe1M.jpg"],
-        ["1962","http://i.imgur.com/hGn3zZY.jpg"],
-        ["2003","http://i.imgur.com/sMnwUl5.jpg"],
-        ["2010","http://i.imgur.com/OpH6k13.jpg"]
-    ]],
-    ["143",[
-        ["1962","http://i.imgur.com/IzscS6I.jpg"],
-        ["2003","http://i.imgur.com/ss6dPpx.jpg"],
-        ["2010","http://i.imgur.com/2EAi185.jpg"]
-    ]],
-    ["eye",[
-        ["manual","http://i.imgur.com/yYEh4pH.jpg"],
-        ["training","http://i.imgur.com/I7kydTB.jpg"]
-    ]],
-    ["spine",[
-        ["before","http://i.imgur.com/HmuYoTQ.jpg"],
-        ["after","http://i.imgur.com/EXmkZIo.jpg"]
-    ]],
-    ["brain",[
-        ["A","http://i.imgur.com/ZXtiAvu.jpg"],
-        ["C","http://i.imgur.com/i4e2o28.jpg"],
-        ["B","http://i.imgur.com/FMaaBJ8.jpg"]
-    ]],
-    ["helen",[
-        ["a","http://i.imgur.com/VoEbsZU.jpg"],
-        ["b","http://i.imgur.com/WXTwlqD.jpg"],
-        ["c","http://i.imgur.com/tDecIgE.jpg"],
-        ["d","http://i.imgur.com/IRcqoyw.jpg"],
-        ["e","http://i.imgur.com/Wzx7zBP.jpg"],
-        ["f","http://i.imgur.com/1qXcTUQ.jpg"],
-        ["g","http://i.imgur.com/xIKH6Fu.jpg"],
-        ["h","http://i.imgur.com/61lbDD3.jpg"],
-        ["i","http://i.imgur.com/kDIsPlR.jpg"],
-        ["j","http://i.imgur.com/i4zGiQX.jpg"],
-        ["k","http://i.imgur.com/fjfLnPc.jpg"],
-        ["l","http://i.imgur.com/kwJEBkL.jpg"]
-    ]]
-] 
+ "pages": [
+   {"name": "FrontCover",
+    "layers": [
+      {"dzi":  "/data/dzi/2003_Reg2010/ChadGospels-001-FrontCover-2003_Reg2010.dzi",
+       "version": "2003_Reg2010",
+       "pixelsPerMeter": 13000},
+      {"dzi": "/data/dzi/2010/ChadGospels-001-FrontCover-2010.dzi",
+       "version": "2010",
+       "pixelsPerMeter": 13000}}]
 ```
 Here we can see that the set has a name for each "page" as well as a name for each "layer" within the page. The names of the pages/layers will be displayed to the viewer at all times so they know what they are looking at.
 
